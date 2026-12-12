@@ -1,6 +1,7 @@
 // Cache para que la app abra sin conexión en el gym.
-const CACHE = 'anotador-v1';
-const FILES = ['./', 'index.html', 'css/styles.css', 'js/data.js', 'js/app.js', 'vendor/chart.umd.min.js', 'manifest.webmanifest', 'icon.svg'];
+const CACHE = 'anotador-v2';
+const FILES = ['./', 'index.html', 'css/styles.css', 'js/data.js', 'js/app.js', 'vendor/chart.umd.min.js', 'manifest.webmanifest',
+  'icon.svg', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
